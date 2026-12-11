@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## Version 2.0.0
+
+### Breaking
+
+- Drop the `cmb2/cmb2` Composer requirement; sites must require CMB2 themselves
+
+### Chore
+
+- Declare CMB2 in the `Requires Plugins` plugin header
+
 ## Version 1.2.10
 
 ### Chore

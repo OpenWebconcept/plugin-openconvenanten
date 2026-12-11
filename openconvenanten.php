@@ -7,6 +7,7 @@ declare(strict_types=1);
  * Plugin URI:        https://www.yard.nl/
  * Description:       Voegt de OpenConvenanten functionaliteit toe aan de website
  * Version:           1.2.10
+ * Requires Plugins:  cmb2
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
  * License:           GPL-3.0
