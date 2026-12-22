@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Version 1.2.11
+
+### Fix
+
+- Resolve PHP 8.4 deprecations
+
 ## Version 1.2.10
 
 ### Chore
